@@ -1,0 +1,26 @@
+[project]
+name = "langchainantigravity"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Samar", email = "88949185+Samar20464@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.3",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.8",
+    "langgraph-checkpoint>=4.3.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchainantigravity = "langchainantigravity:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
